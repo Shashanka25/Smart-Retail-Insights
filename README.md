@@ -110,8 +110,6 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/Smart_Retail_Insig
 - Numeric correlation heatmap
 - Automatically generated observations to support the final report
 
-## Important
-Do not claim a result until you have run the notebook and checked the actual output. Add your own short interpretation of the charts and findings before submitting the project. The notebook generates chart images in the `visualizations/` folder.
 
 ## Author
 - **Name:** Shashanka Biswas
