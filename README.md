@@ -1,6 +1,6 @@
 # Smart Retail Insights: Sales Trends, Customer Behavior & Profitability
 
-An end-to-end exploratory data analysis (EDA) project using the Sample Superstore retail transaction dataset (`2014-01-03` to `2017-12-30`). The analysis examines revenue and profit trends, product and regional performance, customer segments, and the relationship between discounting and profitability.
+An end-to-end exploratory data analysis (EDA) project using the Sample Superstore retail transaction dataset (`2014-01-03` to `2024-12-30`). The analysis examines revenue and profit trends, product and regional performance, customer segments, and the relationship between discounting and profitability.
 
 ---
 
